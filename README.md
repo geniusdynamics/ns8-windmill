@@ -38,8 +38,8 @@ EOF
 
 | Image | Version |
 |---|---|
-| `ghcr.io/windmill-labs/windmill` | `1.871.1` |
-| `ghcr.io/windmill-labs/windmill-extra` | `1.871.1` |
+| `ghcr.io/windmill-labs/windmill` | `1.905.0` |
+| `ghcr.io/windmill-labs/windmill-extra` | `1.905.0` |
 | `ghcr.io/windmill-labs/caddy-l4` | `2.11.4-1` |
 | `docker.io/postgres` | `18.7` |
 
