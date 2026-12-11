@@ -38,8 +38,8 @@ EOF
 
 | Image | Version |
 |---|---|
-| `ghcr.io/windmill-labs/windmill` | `1.871.1` |
-| `ghcr.io/windmill-labs/windmill-extra` | `1.871.1` |
+| `ghcr.io/windmill-labs/windmill` | `1.905.0` |
+| `ghcr.io/windmill-labs/windmill-extra` | `1.905.0` |
 | `ghcr.io/windmill-labs/caddy-l4` | `2.11.4-1` |
 | `docker.io/postgres` | `18.7` |
 
@@ -107,3 +107,14 @@ Application documentation: https://www.windmill.dev/docs
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Metrics
+
+`imageroot/bin/export-metrics` exports Prometheus metrics through the NS8 node
+exporter (run every 5 minutes, no HTTP port is opened): `windmill_module_info`,
+`windmill_module_configured`, `windmill_containers_running` and
+`windmill_containers_total`.
+
+Metrics are on by default. Disable them per instance with
+`redis-exec HSET module/<module_id>/metrics enabled 0`, re-enable with
+`enabled 1`; `METRICS_ENABLED=0` in the module environment also disables them.
